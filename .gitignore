@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Generated point-cloud exports can be very large and may contain private scans.
+*.las
+*.laz
+*.ply
+*.pcd
+cloud.bin
+conversion_metadata.json
